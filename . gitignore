@@ -1,0 +1,9 @@
+venv/
+__pycache__/
+instance/
+.  env
+*.db
+*.sqlite3
+staticfiles/
+model.pkl
+cookies.txt

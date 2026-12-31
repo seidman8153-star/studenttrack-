@@ -1,0 +1,9 @@
+flask
+flask-sqlalchemy
+flask-migrate
+scikit-learn
+numpy
+joblib
+python-dotenv
+gunicorn
+pytest

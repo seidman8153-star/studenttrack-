@@ -187,7 +187,7 @@ def train_command():
 @app.route("/api/health", methods=["GET"])
 def health_check():
   return jsonify({"status": "ok", "service": "StudentTrack Flask API"}), 200
- @app.route("/api/students/<int:student_id>", methods=["PATCH"])
+@app.route("/api/students/<int:student_id>", methods=["PATCH"])
 def update_student(student_id):
     student = get_my_student(student_id)
     if student is None:
@@ -198,7 +198,7 @@ def update_student(student_id):
         student.hours = float(data["hours"])
     if "attendance" in data:
         student.attendance = float(data["attendance"])
-     if "previous" in data:
+    if "previous" in data:
         student.previous = float(data["previous"])
 
     db.session.commit()
@@ -207,6 +207,6 @@ def update_student(student_id):
         hours=student.hours,
         attendance=student.attendance,
         previous=student.previous,
-    ), 200 
+    ), 200
 if __name__ == "__main__":
     app.run(debug=True)

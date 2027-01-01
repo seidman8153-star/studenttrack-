@@ -184,5 +184,8 @@ def train_command():
     accuracy = mlcore.train_and_save()
     print(f"Model trained. Test accuracy: {accuracy:.0%}")
 
+@app.route("/api/health", methods=["GET"])
+def health_check():
+  return jsonify({"status": "ok", "service": "StudentTrack Flask API"}), 200
 if __name__ == "__main__":
     app.run(debug=True)
